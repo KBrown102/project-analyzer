@@ -1,5 +1,10 @@
 # 项目结构分析器
 
+> **归档说明（2026-12-30）**：这个工具的分析能力已经并入 [WildCode 工具箱](https://toolbox.wildcode.cn)，安装版里叫「项目诊断」。
+>
+> 归档不等于不能用。网页版 [kbrown102.github.io/project-analyzer](https://kbrown102.github.io/project-analyzer/) 打开就能跑；单文件 project-analyzer.html 也能单独下载、双击使用；源码照旧可以自己改、自己打包成 exe。这里只是不再单独迭代，新功能的入口挪到了工具箱。
+
+
 一个独立的本地工具项目：读取你选的项目目录，判断它是什么类型、流程卡在哪一步、缺哪些关键文件，并给出下一步建议。也附带把它打包成独立 exe 的脚本。
 
 ## 这个工具干什么
